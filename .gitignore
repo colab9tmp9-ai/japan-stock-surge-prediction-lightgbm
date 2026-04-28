@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment variables / secrets
+.env
+.env.*
+*.env
+
+# 実データ (JQuants API 利用規約により非公開)
+# data/ 以下の全CSV・Excelを除外し、dummy/ 配下だけ許可する
+data/**/*.csv
+data/**/*.xlsx
+!data/dummy/
+!data/dummy/**
+
+# 学習済みモデル (容量大のため除外)
+*.pkl
+*.model
+*.lgbm
+models/
+
+# 中間生成ファイル
